@@ -1,0 +1,33 @@
+{
+ "n": 3302,
+ "name": "Sequences Visual Builder",
+ "function": "builds arithmetic sequence visually: perimeter, area, copies and diagonal at any scale",
+ "palette": "#38bdf8",
+ "layout": "bench",
+ "port": 33020,
+ "defaults": [
+  3.0,
+  4.0,
+  100.0,
+  10.0
+ ],
+ "result": [
+  12.0,
+  9.0,
+  39.6,
+  4.24
+ ],
+ "inputs": [
+  "Side / radius",
+  "Copies to build",
+  "Scale (%)",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Perimeter (one)",
+  "Area (one)",
+  "Total area with margin",
+  "Diagonal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/></svg>"
+}
